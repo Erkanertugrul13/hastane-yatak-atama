@@ -1,0 +1,483 @@
+﻿CCSR Diagnosis Code,aciklama,mdc,kayit
+BLD001,Nutritional anemia,16,5170
+BLD002,Hemolytic anemia,16,690
+BLD003,Aplastic anemia,16,3189
+BLD004,Acute posthemorrhagic anemia,16,3555
+BLD005,Sickle cell trait/anemia,16,7788
+BLD006,Coagulation and hemorrhagic disorders,16,3685
+BLD007,Diseases of white blood cells,16,2098
+BLD008,Immunity disorders,04,495
+BLD009,Postprocedural or postoperative complications of the spleen,21,25
+BLD010,Other specified and unspecified hematologic conditions,16,439
+CIR001,Chronic rheumatic heart disease,05,2015
+CIR002,Acute rheumatic heart disease,05,40
+CIR003,Nonrheumatic and unspecified valve disorders,05,11205
+CIR004,Endocarditis and endocardial disease,05,813
+CIR005,Myocarditis and cardiomyopathy,05,1709
+CIR006,Pericarditis and pericardial disease,05,2852
+CIR007,Essential hypertension,05,700
+CIR008,Hypertension with complications and secondary hypertension,05,11092
+CIR009,Acute myocardial infarction,05,28062
+CIR010,Complications of acute myocardial infarction,05,55
+CIR011,Coronary atherosclerosis and other heart disease,05,24635
+CIR012,Nonspecific chest pain,05,11298
+CIR013,Acute pulmonary embolism,04,10918
+CIR014,Pulmonary heart disease,05,889
+CIR015,Other and ill-defined heart disease,05,787
+CIR016,Conduction disorders,05,5136
+CIR017,Cardiac dysrhythmias,05,35342
+CIR018,Cardiac arrest and ventricular fibrillation,05,1352
+CIR019,Heart failure,05,61809
+CIR020,Cerebral infarction,01,30337
+CIR021,Acute hemorrhagic cerebrovascular disease,01,7676
+CIR022,Sequela of hemorrhagic cerebrovascular disease,01,1375
+CIR023,Occlusion or stenosis of precerebral or cerebral arteries without infarction,01,5610
+CIR024,Other and ill-defined cerebrovascular disease,01,2821
+CIR025,Sequela of cerebral infarction and other cerebrovascular disease,01,7012
+CIR026,Peripheral and visceral vascular disease,05,5029
+CIR027,Arterial dissections,05,1476
+CIR028,Gangrene,05,544
+CIR029,Aortic; peripheral; and visceral artery aneurysms,05,3979
+CIR030,Aortic and peripheral arterial embolism or thrombosis,05,767
+CIR031,Hypotension,05,6797
+CIR032,Other specified and unspecified circulatory disease,05,641
+CIR033,Acute phlebitis; thrombophlebitis and thromboembolism,05,5620
+CIR034,Chronic phlebitis; thrombophlebitis and thromboembolism,05,133
+CIR035,Varicose veins of lower extremity,05,483
+CIR036,Postthrombotic syndrome and venous insufficiency/hypertension,05,1099
+CIR038,Postprocedural or postoperative circulatory system complication,05,1014
+CIR039,Other specified diseases of veins and lymphatics,06,1087
+DIG001,Intestinal infection,06,11097
+DIG002,Disorders of teeth and gingiva,03,864
+DIG003,Diseases of mouth; excluding dental,03,1668
+DIG004,Esophageal disorders,06,6786
+DIG005,Gastroduodenal ulcer,06,1687
+DIG006,Gastrointestinal and biliary perforation,06,491
+DIG007,Gastritis and duodenitis,06,5534
+DIG008,Other specified and unspecified disorders of stomach and duodenum,06,3419
+DIG009,Appendicitis and other appendiceal conditions,06,12686
+DIG010,Abdominal hernia,06,10817
+DIG011,Regional enteritis and ulcerative colitis,06,5625
+DIG012,Intestinal obstruction and ileus,06,16770
+DIG013,Diverticulosis and diverticulitis,06,17007
+DIG014,Hemorrhoids,06,1749
+DIG015,Anal and rectal conditions,06,1696
+DIG016,Peritonitis and intra-abdominal abscess,06,2889
+DIG017,Biliary tract disease,07,23372
+DIG018,Hepatic failure,07,1038
+DIG019,Other specified and unspecified liver disease,07,11435
+DIG020,Pancreatic disorders (excluding diabetes),07,13854
+DIG021,Gastrointestinal hemorrhage,06,15458
+DIG022,Noninfectious gastroenteritis,06,7895
+DIG023,Noninfectious hepatitis,07,615
+DIG024,Postprocedural or postoperative digestive system complication,06,7314
+DIG025,Other specified and unspecified gastrointestinal disorders,06,7490
+EAR001,Otitis media,03,385
+EAR002,Diseases of middle ear and mastoid (except otitis media),03,458
+EAR003,Diseases of inner ear and related conditions,03,2749
+EAR004,Hearing loss,03,48
+EAR005,Postprocedural or postoperative ear and/or mastoid process complication,03,9
+EAR006,Other specified and unspecified disorders of the ear,03,560
+END001,Thyroid disorders,10,1919
+END002,Diabetes mellitus without complication,10,48
+END003,Diabetes mellitus with complication,10,42353
+END007,Nutritional deficiencies,10,458
+END008,Malnutrition,10,979
+END009,Obesity,10,19327
+END010,Disorders of lipid metabolism,10,165
+END011,Fluid and electrolyte disorders,10,23544
+END012,Cystic fibrosis,04,234
+END013,Pituitary disorders,10,3396
+END014,Postprocedural or postoperative endocrine or metabolic complication,10,167
+END015,Other specified and unspecified endocrine disorders,10,1833
+END016,Other specified and unspecified nutritional and metabolic disorders,10,4762
+EYE001,Cornea and external disease,02,317
+EYE002,Cataract and other lens disorders,02,38
+EYE003,Glaucoma,02,107
+EYE004,Uveitis and ocular inflammation,02,142
+EYE005,Retinal and vitreous conditions,02,554
+EYE006,Neuro-ophthalmology,02,798
+EYE007,Strabismus,02,22
+EYE008,Oculofacial plastics and orbital conditions,02,464
+EYE010,Blindness and vision defects,02,499
+EYE011,Postprocedural or postoperative eye complication,21,28
+EYE012,Other specified eye disorders,02,299
+FAC001,Encounter for administrative purposes,23,1
+FAC003,"Encounter for observation and examination for conditions ruled out (excludes infectious disease, neoplasm, mental disorders)",23,281
+FAC004,Encounter for prophylactic or other procedures,09,928
+FAC006,Encounter for antineoplastic therapies,17,8334
+FAC007,Encounter for mental health conditions,23,3
+FAC008,Neoplasm-related encounters,23,304
+FAC009,"Implant, device or graft related encounter",05,190
+FAC010,Other aftercare encounter,23,12006
+FAC012,Other specified encounters and counseling,23,1
+FAC013,Contraceptive and procreative management,23,13
+FAC014,Medical examination/evaluation,23,24
+FAC016,"Exposure, encounters, screening or contact with infectious disease",15,21
+FAC020,Lifestyle/life management factors,23,4
+FAC022,Acquired absence of limb or organ,23,20
+FAC025,Other specified status,11,306
+GEN001,Nephritis; nephrosis; renal sclerosis,11,653
+GEN002,Acute and unspecified renal failure,11,25653
+GEN003,Chronic kidney disease,05,13264
+GEN004,Urinary tract infections,11,31498
+GEN005,Calculus of urinary tract,11,2402
+GEN006,Other specified and unspecified diseases of kidney and ureters,11,7167
+GEN007,Other specified and unspecified diseases of bladder and urethra,11,1023
+GEN008,Urinary incontinence,11,93
+GEN009,Hematuria,11,932
+GEN010,Proteinuria,11,9
+GEN011,Vesicoureteral reflux,11,117
+GEN012,Hyperplasia of prostate,12,2670
+GEN013,Inflammatory conditions of male genital organs,12,1471
+GEN014,Erectile dysfunction,12,69
+GEN016,Other specified male genital disorders,12,611
+GEN017,Nonmalignant breast conditions,09,851
+GEN018,Inflammatory diseases of female pelvic organs,13,1537
+GEN019,Endometriosis,13,846
+GEN020,Prolapse of female genital organs,13,896
+GEN021,Menstrual disorders,13,395
+GEN022,Benign ovarian cyst,13,894
+GEN023,Menopausal disorders,13,210
+GEN024,Female infertility,13,5
+GEN025,Other specified female genital disorders,13,1824
+GEN026,Postprocedural or postoperative genitourinary system complication,21,1473
+INF001,Tuberculosis,04,537
+INF002,Septicemia,18,148605
+INF003,Bacterial infections,18,418
+INF004,Fungal infections,18,179
+INF005,Foodborne intoxications,06,265
+INF006,HIV infection,24,1157
+INF007,Hepatitis,07,1490
+INF008,Viral infection,18,3652
+INF009,"Parasitic, other specified and unspecified infections",18,1292
+INF010,Sexually transmitted infections (excluding HIV and hepatitis),01,561
+INF011,Sequela of specified infectious disease conditions,01,3
+INF012,COVID-19,04,23484
+INJ001,"Fracture of head and neck, initial encounter",03,2801
+INJ002,"Fracture of the spine and back, initial encounter",08,6055
+INJ003,"Fracture of torso, initial encounter",04,6999
+INJ004,"Fracture of the upper limb, initial encounter",08,6876
+INJ005,"Fracture of the lower limb (except hip), initial encounter",08,12767
+INJ006,"Fracture of the neck of the femur (hip), initial encounter",08,16682
+INJ007,"Dislocations, initial encounter",08,1222
+INJ008,"Traumatic brain injury (TBI); concussion, initial encounter",01,11825
+INJ009,"Spinal cord injury (SCI), initial encounter",01,642
+INJ010,"Internal organ injury, initial encounter",04,4594
+INJ011,"Open wounds of head and neck, initial encounter",09,1559
+INJ012,"Open wounds to limbs, initial encounter",08,1685
+INJ013,"Open wounds of trunk, initial encounter",09,769
+INJ014,"Amputation of a limb, initial encounter",08,256
+INJ015,"Amputation of other body parts, initial encounter",03,8
+INJ016,"Injury to blood vessels, initial encounter",05,446
+INJ017,"Superficial injury; contusion, initial encounter",09,2555
+INJ018,"Crushing injury, initial encounter",08,145
+INJ019,"Burn and corrosion, initial encounter",22,1981
+INJ020,"Effect of foreign body entering opening, initial encounter",06,1747
+INJ021,"Effect of other external causes, initial encounter",21,478
+INJ022,"Poisoning by drugs, initial encounter",21,9720
+INJ023,"Toxic effects, initial encounter",21,1043
+INJ024,"Sprains and strains, initial encounter",08,1357
+INJ025,"Injury to nerves, muscles and tendons, initial encounter",01,257
+INJ026,Other specified injury,08,1909
+INJ027,Other unspecified injury,03,403
+INJ028,"Adverse effects of drugs and medicaments, initial encounter",21,9
+INJ030,Drug induced or toxic related condition,05,3111
+INJ031,Allergic reactions,21,1263
+INJ032,Maltreatment/abuse,21,432
+INJ033,"Complication of cardiovascular device, implant or graft, initial encounter",05,11437
+INJ034,"Complication of genitourinary device, implant or graft, initial encounter",11,11404
+INJ035,"Complication of internal orthopedic device or implant, initial encounter",08,8590
+INJ036,"Complication of transplanted organs or tissue, initial encounter",11,3895
+INJ037,"Complication of other surgical or medical care, injury, initial encounter",18,19388
+INJ038,"Fracture of head and neck, subsequent encounter",23,49
+INJ039,"Fracture of the spine and back, subsequent encounter",23,442
+INJ040,"Fracture of torso, subsequent encounter",23,476
+INJ041,"Fracture of the upper limb, subsequent encounter",23,317
+INJ042,"Fracture of lower limb (except hip), subsequent encounter",23,983
+INJ043,"Fracture of the neck of the femur (hip), subsequent encounter",23,1423
+INJ044,"Dislocations, subsequent encounter",23,18
+INJ045,"Traumatic brain injury (TBI); concussion, subsequent encounter",23,1175
+INJ046,"Spinal cord injury (SCI), subsequent encounter",23,238
+INJ047,"Internal organ injury, subsequent encounter",23,66
+INJ048,"Open wounds of head and neck, subsequent encounter",23,6
+INJ049,"Open wounds to limbs, subsequent encounter",23,31
+INJ050,"Open wounds of trunk, subsequent encounter",23,12
+INJ051,"Amputation of a limb, subsequent encounter",23,16
+INJ052,"Amputation of other body parts, subsequent encounter",23,1
+INJ053,"Injury to blood vessels, subsequent encounter",23,2
+INJ054,"Superficial injury; contusion, subsequent encounter",23,24
+INJ055,"Crushing injury, subsequent encounter",23,7
+INJ056,"Burns and corrosion, subsequent encounter",23,47
+INJ057,"Effect of foreign body entering opening, subsequent encounter",23,1
+INJ058,"Effect of other external causes, subsequent encounter",23,3
+INJ059,"Poisoning by drugs, subsequent encounter",23,2
+INJ060,"Toxic effects, subsequent encounter",23,2
+INJ061,"Sprains and strains, subsequent encounter",23,55
+INJ062,"Injury to nerves, muscles and tendons, subsequent encounter",23,11
+INJ063,"Other specified injury, subsequent encounter",23,28
+INJ064,"Other unspecified injuries, subsequent encounter",23,5
+INJ067,"Allergic reactions, subsequent encounter",23,2
+INJ068,"Maltreatment/abuse, subsequent encounter",23,6
+INJ069,"Complication of cardiovascular device, implant or graft, subsequent encounter",23,25
+INJ070,"Complication of genitourinary device, implant or graft, subsequent encounter",23,11
+INJ071,"Complication of internal orthopedic device or implant, subsequent encounter",08,160
+INJ072,"Complication of other surgical or medical care, injury, subsequent encounter",23,71
+INJ073,"Injury, sequela",08,105
+INJ074,"Effect of other external causes, sequela",21,3
+INJ075,"Poisoning/toxic effect/adverse effects/underdosing, sequela",21,2
+INJ076,"Complication, sequela",21,18
+MAL001,Cardiac and circulatory congenital anomalies,05,3254
+MAL002,Digestive congenital anomalies,06,852
+MAL003,Genitourinary congenital anomalies,11,482
+MAL004,Nervous system congenital anomalies,01,549
+MAL005,"Congenital malformations of eye, ear, face, neck",03,109
+MAL006,Cleft lip or palate,03,201
+MAL007,Respiratory congenital malformations,03,254
+MAL008,Musculoskeletal congenital conditions,08,1149
+MAL009,Chromosomal abnormalities,19,26
+MAL010,Other specified and unspecified congenital anomalies,08,282
+MBD001,Schizophrenia spectrum and other psychotic disorders,19,34353
+MBD002,Depressive disorders,19,20676
+MBD003,Bipolar and related disorders,19,15539
+MBD004,Other specified and unspecified mood disorders,19,2381
+MBD005,Anxiety and fear-related disorders,19,1487
+MBD006,Obsessive-compulsive and related disorders,19,171
+MBD007,Trauma- and stressor-related disorders,19,4315
+MBD008,"Disruptive, impulse-control and conduct disorders",19,857
+MBD009,Personality disorders,19,1302
+MBD010,Feeding and eating disorders,19,645
+MBD011,Somatic disorders,19,139
+MBD012,Suicidal ideation/attempt/intentional self-harm,21,4871
+MBD013,Miscellaneous mental and behavioral disorders/conditions,19,982
+MBD014,Neurodevelopmental disorders,19,955
+MBD017,Alcohol-related disorders,20,40412
+MBD018,Opioid-related disorders,20,8620
+MBD019,Cannabis-related disorders,20,830
+MBD020,Sedative-related disorders,20,1499
+MBD021,Stimulant-related disorders,20,4216
+MBD022,Hallucinogen-related disorders,20,189
+MBD023,Inhalant-related disorders,20,15
+MBD024,Tobacco-related disorders,20,3
+MBD025,Other specified substance-related disorders,20,1588
+MBD026,Mental and substance use disorders in remission,19,145
+MBD027,Suicide attempt/intentional self-harm; subsequent encounter,23,1
+MBD034,Mental and substance use disorders; sequela,21,1
+MUS001,Infective arthritis,08,1494
+MUS002,Osteomyelitis,08,3591
+MUS003,Rheumatoid arthritis and related disease,08,620
+MUS004,Juvenile arthritis,08,28
+MUS005,Other specified chronic arthropathy,08,2
+MUS006,Osteoarthritis,08,31466
+MUS007,Other specified joint disorders,08,1111
+MUS008,Immune-mediated/reactive arthropathies,08,49
+MUS009,Tendon and synovial disorders,08,1100
+MUS010,"Musculoskeletal pain, not low back pain",08,2396
+MUS011,Spondylopathies/spondyloarthropathy (including infective),08,30155
+MUS012,Biomechanical lesions,08,26
+MUS013,Osteoporosis,08,2193
+MUS014,"Pathological fracture, initial encounter",08,1869
+MUS015,"Pathological fracture, subsequent encounter",23,134
+MUS016,"Stress fracture, initial encounter",08,1328
+MUS017,"Stress fracture, subsequent encounter",23,59
+MUS018,"Atypical fracture, initial encounter",08,35
+MUS019,"Atypical fracture, subsequent encounter",08,2
+MUS020,"Pathological, stress and atypical fractures, sequela",08,7
+MUS021,Acquired foot deformities,08,206
+MUS022,Scoliosis and other postural dorsopathic deformities,08,1389
+MUS023,Acquired deformities (excluding foot),08,610
+MUS024,Systemic lupus erythematosus and connective tissue disorders,08,2267
+MUS025,Other specified connective tissue disease,08,1785
+MUS026,Muscle disorders,08,3679
+MUS027,Musculoskeletal abscess,08,51
+MUS028,Other specified bone disease and musculoskeletal deformities,05,1001
+MUS029,Disorders of jaw,03,1045
+MUS030,Aseptic necrosis and osteonecrosis,08,624
+MUS031,Traumatic arthropathy,08,110
+MUS032,Neurogenic/neuropathic arthropathy,08,34
+MUS033,Gout,08,1258
+MUS034,Crystal arthropathies (excluding gout),08,270
+MUS036,Autoinflammatory syndromes,08,32
+MUS037,Postprocedural or postoperative musculoskeletal system complication,23,1241
+MUS038,Low back pain,08,1036
+NEO001,Head and neck cancers - eye,02,62
+NEO002,Head and neck cancers - lip and oral cavity,03,1061
+NEO003,Head and neck cancers - throat,03,152
+NEO004,Head and neck cancers - salivary gland,03,180
+NEO005,Head and neck cancers - nasopharyngeal,03,86
+NEO006,Head and neck cancers - hypopharyngeal,03,73
+NEO007,Head and neck cancers - pharyngeal,03,41
+NEO008,Head and neck cancers - laryngeal,03,391
+NEO009,Head and neck cancers - tonsils,03,188
+NEO010,Head and neck cancers - all other types,03,235
+NEO011,Cardiac cancers,04,108
+NEO012,Gastrointestinal cancers - esophagus,06,961
+NEO013,Gastrointestinal cancers - stomach,06,2246
+NEO014,Gastrointestinal cancers - small intestine,06,405
+NEO015,Gastrointestinal cancers - colorectal,06,8144
+NEO016,Gastrointestinal cancers - anus,06,214
+NEO017,Gastrointestinal cancers - liver,07,1269
+NEO018,Gastrointestinal cancers - bile duct,07,726
+NEO019,Gastrointestinal cancers - gallbladder,07,240
+NEO020,Gastrointestinal cancers - peritoneum,06,128
+NEO021,Gastrointestinal cancers - all other types,07,736
+NEO022,Respiratory cancers,04,8643
+NEO023,Bone cancer,08,482
+NEO024,Sarcoma,08,653
+NEO025,Skin cancers - melanoma,09,142
+NEO026,Skin cancers - basal cell carcinoma,09,66
+NEO027,Skin cancers - squamous cell carcinoma,09,198
+NEO028,Skin cancers - all other types,09,80
+NEO029,Breast cancer - ductal carcinoma in situ (DCIS),09,631
+NEO030,Breast cancer - all other types,09,2823
+NEO031,Female reproductive system cancers - uterus,13,344
+NEO032,Female reproductive system cancers - cervix,13,610
+NEO033,Female reproductive system cancers - ovary,13,1413
+NEO034,Female reproductive system cancers - fallopian tube,13,144
+NEO035,Female reproductive system cancers - endometrium,13,1347
+NEO036,Female reproductive system cancers - vulva,13,186
+NEO037,Female reproductive system cancers - vagina,13,43
+NEO038,Female reproductive system cancers - all other types,13,90
+NEO039,Male reproductive system cancers - prostate,12,3026
+NEO040,Male reproductive system cancers - testis,12,110
+NEO041,Male reproductive system cancers - penis,12,58
+NEO042,Male reproductive system cancers - all other types,12,9
+NEO043,Urinary system cancers - bladder,11,2009
+NEO044,Urinary system cancers - ureter and renal pelvis,11,417
+NEO045,Urinary system cancers - kidney,11,2722
+NEO046,Urinary system cancers - urethra,11,46
+NEO047,Urinary system cancers - all other types,11,73
+NEO048,Nervous system cancers - brain,01,2627
+NEO049,Nervous system cancers - all other types,01,111
+NEO050,Endocrine system cancers - thyroid,10,889
+NEO051,Endocrine system cancers - pancreas,07,3186
+NEO052,Endocrine system cancers - thymus,17,207
+NEO053,Endocrine system cancers - adrenocortical,10,27
+NEO054,Endocrine system cancers - parathyroid,10,4
+NEO055,Endocrine system cancers - pituitary gland,01,13
+NEO056,Endocrine system cancers - all other types,10,124
+NEO057,Hodgkin lymphoma,17,289
+NEO058,Non-Hodgkin lymphoma,17,3034
+NEO059,Leukemia - acute lymphoblastic leukemia (ALL),17,532
+NEO060,Leukemia - acute myeloid leukemia (AML),17,1471
+NEO061,Leukemia - chronic lymphocytic leukemia (CLL),17,345
+NEO062,Leukemia - chronic myeloid leukemia (CML),17,268
+NEO063,Leukemia - hairy cell,17,16
+NEO064,Leukemia - all other types,17,286
+NEO065,Multiple myeloma,17,1968
+NEO066,Malignant neuroendocrine tumors,17,1321
+NEO067,Mesothelioma,04,182
+NEO068,Myelodysplastic syndrome (MDS),17,693
+NEO069,Cancer of other sites,08,126
+NEO070,Secondary malignancies,01,14829
+NEO071,"Malignant neoplasm, unspecified",17,232
+NEO072,Neoplasms of unspecified nature or uncertain behavior,01,1978
+NEO073,Benign neoplasms,13,13283
+NEO074,Conditions due to neoplasm or the treatment of neoplasm,23,3789
+NEO075,Leukemia in remission,17,217
+NEO078,Myeloma in remission,17,75
+NVS001,Meningitis,01,867
+NVS002,Encephalitis,01,828
+NVS003,Other specified CNS infection and poliomyelitis,01,81
+NVS004,Parkinson`s disease,01,2305
+NVS005,Multiple sclerosis,01,1486
+NVS006,Other nervous system disorders (often hereditary or degenerative),01,1389
+NVS007,Cerebral palsy,01,90
+NVS008,Paralysis (other than cerebral palsy),01,1046
+NVS009,Epilepsy; convulsions,01,24299
+NVS010,Headache; including migraine,01,3362
+NVS011,Neurocognitive disorders,01,7110
+NVS012,Transient cerebral ischemia,01,6426
+NVS013,Coma; stupor; and brain damage,01,280
+NVS014,CNS abscess,01,622
+NVS015,Polyneuropathies,01,1539
+NVS016,Sleep wake disorders,03,847
+NVS017,Nerve and nerve root disorders,01,1682
+NVS018,Myopathies,01,938
+NVS019,Nervous system pain and pain syndromes,23,1965
+NVS020,Other nervous system disorders (neither hereditary nor degenerative),01,12431
+NVS021,Postprocedural or postoperative nervous system complication,01,413
+NVS022,Sequela of specified nervous system conditions,01,7
+PNL001,Liveborn,15,195421
+PNL002,Short gestation; low birth weight; and fetal growth retardation,15,253
+PNL003,Neonatal acidemia and hypoxia,15,26
+PNL004,Neonatal cerebral disorders,15,220
+PNL005,Respiratory distress syndrome,15,371
+PNL006,Respiratory perinatal condition,04,509
+PNL007,Hemolytic jaundice and perinatal jaundice,15,1972
+PNL008,Birth trauma,15,40
+PNL009,Perinatal infections,18,676
+PNL010,Newborn affected by maternal conditions or complications of labor/delivery,15,22
+PNL011,Hemorrhagic and hematologic disorders of newborn,15,59
+PNL012,Neonatal digestive and feeding disorders,15,387
+PNL013,Other specified and unspecified perinatal conditions,15,910
+PNL014,Neonatal abstinence syndrome,15,57
+PRG001,Antenatal screening,23,1
+PRG003,Spontaneous abortion and complications of spontaneous abortion,14,1098
+PRG004,Induced abortion and complications of termination of pregnancy,14,340
+PRG005,Ectopic pregnancy and complications of ectopic pregnancy,14,1049
+PRG006,Molar pregnancy and other abnormal products of conception,14,492
+PRG007,Complications following ectopic and/or molar pregnancy,14,22
+PRG009,"Early, first or unspecified trimester hemorrhage",14,72
+PRG010,Hemorrhage after first trimester,14,380
+PRG011,Early or threatened labor,14,11818
+PRG012,Multiple gestation,14,1144
+PRG013,Maternal care related to fetal conditions,14,13303
+PRG014,Polyhydramnios and other problems of amniotic cavity,14,6364
+PRG015,Obstetric history affecting care in pregnancy,14,32
+PRG016,Previous C-section,14,22525
+PRG017,Maternal care for abnormality of pelvic organs,14,1382
+PRG018,Maternal care related to disorders of the placenta and placental implantation,14,2957
+PRG019,Diabetes or abnormal glucose tolerance complicating pregnancy; childbirth; or the puerperium,14,9767
+PRG020,Hypertension and hypertensive-related conditions complicating pregnancy; childbirth; and the puerperium,14,23605
+PRG021,Maternal intrauterine infection,14,494
+PRG022,Prolonged pregnancy,14,25890
+PRG023,Complications specified during childbirth,14,38455
+PRG024,"Malposition, disproportion or other labor complications",14,17825
+PRG025,Anesthesia complications during pregnancy,14,5
+PRG026,OB-related trauma to perineum and vulva,14,8769
+PRG027,Complications specified during the puerperium,14,2555
+PRG028,Other specified complications in pregnancy,14,9084
+PRG029,"Uncomplicated pregnancy, delivery or puerperium",14,18281
+RSP001,Sinusitis,03,442
+RSP002,Pneumonia (except that caused by tuberculosis),04,34427
+RSP003,Influenza,03,4154
+RSP004,Acute and chronic tonsillitis,03,2003
+RSP005,Acute bronchitis,04,7215
+RSP006,Other specified upper respiratory infections,03,3139
+RSP007,Other specified and unspecified upper respiratory disease,03,970
+RSP008,Chronic obstructive pulmonary disease and bronchiectasis,04,21040
+RSP009,Asthma,04,16142
+RSP010,Aspiration pneumonitis,04,8070
+RSP011,"Pleurisy, pleural effusion and pulmonary collapse",04,3537
+RSP012,Respiratory failure; insufficiency; arrest,04,23765
+RSP013,Lung disease due to external agents,04,314
+RSP014,Pneumothorax,04,1843
+RSP015,Mediastinal disorders,04,169
+RSP016,Other specified and unspecified lower respiratory disease,04,3520
+RSP017,Postprocedural or postoperative respiratory system complication,04,2095
+SKN001,Skin and subcutaneous tissue infections,09,28720
+SKN002,Other specified inflammatory condition of skin,09,1653
+SKN003,Pressure ulcer of skin,09,1620
+SKN004,Non-pressure ulcer of skin,09,865
+SKN005,Contact dermatitis,09,174
+SKN006,Postprocedural or postoperative skin complication,21,972
+SKN007,Other specified and unspecified skin disorders,09,627
+SYM001,Syncope,05,10235
+SYM002,Fever,18,1516
+SYM003,Shock,05,359
+SYM004,Nausea and vomiting,06,2746
+SYM005,Dysphagia,06,807
+SYM006,Abdominal pain and other digestive/abdomen signs and symptoms,06,4116
+SYM007,Malaise and fatigue,23,3552
+SYM008,Symptoms of mental and substance use conditions,19,196
+SYM010,Nervous system signs and symptoms,01,5051
+SYM011,Genitourinary signs and symptoms,11,415
+SYM012,Circulatory signs and symptoms,05,2929
+SYM013,Respiratory signs and symptoms,04,2455
+SYM014,Skin/Subcutaneous signs and symptoms,01,911
+SYM015,General sensation/perception signs and symptoms,03,2189
+SYM016,Other general signs and symptoms,10,4927
+SYM017,Abnormal findings without diagnosis,18,3371
+SYM018,Prediabetes,10,4
+XXX000,Unacceptable PDX,23,12

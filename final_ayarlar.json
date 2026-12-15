@@ -1,0 +1,27 @@
+{
+  "yontemler": [
+    "fcfs",
+    "cpsat_medyan",
+    "cpsat_lr",
+    "cpsat_rf",
+    "cpsat_gb",
+    "cpsat_q90",
+    "cpsat_gercek",
+    "cpsat_gb_w7",
+    "cpsat_gb_w14",
+    "cpsat_gb_kad"
+  ],
+  "yogunluklar": [
+    0.95,
+    0.8,
+    0.65
+  ],
+  "tekrar": 30,
+  "DET_SURE": 0.25,
+  "MAKS_ADAY": 15,
+  "UZUN_YATIS": 7.0,
+  "GUVENLIK_SN": 60.0,
+  "ISINMA": 30.0,
+  "OLCUM": 180.0,
+  "sure_sn": 8309
+}
